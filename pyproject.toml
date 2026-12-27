@@ -22,4 +22,4 @@ ignore = [
 [tool.pyright]
 typeCheckingMode = "strict"
 pythonVersion = "3.12"
-exclude = [".venv"]
+exclude = [".venv", "venv"]
